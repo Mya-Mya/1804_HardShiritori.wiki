@@ -5,18 +5,3 @@
 
 # V2
 バックトラック法を用いるところは同じだが、単語が自らの後に続く単語を予め把握し「インデックス」としてそのイテレータを保存しておき、バックトラック法での探索時にはそのインデックスを用いることで探索回数を減らし高速化に努める。
-## 疑似コード
-### Load File
-1. Open text file
-2. For row in the file, register the row as one word.
-### Make Index
-* For _w1_ in words and for _w2_ in words, If last letter of _w1_ and first letter of _w2_ mach, register _w2_ in _w1_.
-### Make Shiritori
-1. For _w1_ in words
-2. If _w1_ doesn't have any available words matched to it, return.
-2. For _w2_ in available words mached to _w1_
-3. _w1_ and _w2_ are connected.
-4. Make _w1_ unavailable.
-5. _w1_ <- _w2_ 
-6. Do 2~7
-7. Make previous _w1_ available.
