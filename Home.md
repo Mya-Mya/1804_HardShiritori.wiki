@@ -9,7 +9,10 @@
 ### Load File
 1. Open text file
 2. For row in the file, register the row as one word.
-<br>
 ### Make Index
 * For _w1_ in words and for _w2_ in words, If last letter of _w1_ and first letter of _w2_ mach, register _w2_ in _w1_.
-<br>
+### Make Shiritori
+1. For _w1_ in words
+2. If _w1_ doesn't have any available words matched to it, return.
+2. For _w2_ in available words mached to _w1_
+3. Make 
