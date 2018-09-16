@@ -9,3 +9,7 @@
 ### Load File
 1. Open text file
 2. For row in the file, register the row as one word.
+<br>
+### Make Index
+* For _w1_ in words and for _w2_ in words, If last letter of _w1_ and first letter of _w2_ mach, register _w2_ in _w1_.
+<br>
